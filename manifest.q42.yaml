@@ -26,3 +26,13 @@ artifacts:
   primary_10d: "dist/corridor-princes-highway-south-a1-pbr.10d"
   gtop_q42: "dist/corridor-princes-highway-south-a1-gtop.q42"
   lore_q42: "dist/artefact.q42"
+odrl_policy:
+  policy_id: "PC-PAYDOWN-1.0"
+  attribution_required: true
+  free_for_natural_persons: true
+  perpetual_fees_prohibited: true
+  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
+maturity_tier: "M0"
+provenance:
+  was_derived_from: "urn:sha256:bd5a93b5ab3b9e57bff17ffb71c042e514340c389c2807b7207e9bb47c840610"
+  pre_upgrade_sha256: "bd5a93b5ab3b9e57bff17ffb71c042e514340c389c2807b7207e9bb47c840610"
